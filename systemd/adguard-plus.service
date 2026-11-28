@@ -1,0 +1,17 @@
+[Unit]
+Description=AdGuard Home Plus (Modern UI, Hebrew RTL, AI Assistant & Self-Repair)
+After=network-online.target AdGuardHome.service
+Wants=network-online.target
+
+[Service]
+Type=simple
+ExecStart=/usr/bin/python3 /opt/adguard-plus/backend/adguard_plus.py
+Environment=ADGUARD_PLUS_HOST=0.0.0.0
+Environment=ADGUARD_PLUS_PORT=8088
+Restart=always
+RestartSec=3
+StandardOutput=journal
+StandardError=journal
+
+[Install]
+WantedBy=multi-user.target
