@@ -83,3 +83,7 @@ python demo/screenshots.py       # generates docs/screenshots/*.png via headless
 ## License
 
 MIT. Independent project, not affiliated with AdGuard Software Limited.
+
+## תנאי שימוש ופרטיות | Terms and Privacy
+
+[תנאי שימוש | Terms of Use](TERMS.md) · [מדיניות פרטיות | Privacy Policy](PRIVACY.md)
